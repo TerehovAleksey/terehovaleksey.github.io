@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://terehovaleksey.github.io/sitemap.xml
